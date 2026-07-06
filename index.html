@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daybook — your day, in one place</title>
+  <meta name="theme-color" content="#182230" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Daybook" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Daybook</span>
+      </div>
+      <nav class="nav" aria-label="Main">
+        <a href="#/today" data-nav="today"><span class="nav-ico">☀</span> Today</a>
+        <a href="#/tasks" data-nav="tasks"><span class="nav-ico">✓</span> Tasks</a>
+        <a href="#/calendar" data-nav="calendar"><span class="nav-ico">▦</span> Calendar</a>
+        <a href="#/notes" data-nav="notes"><span class="nav-ico">✎</span> Notes</a>
+        <a href="#/focus" data-nav="focus"><span class="nav-ico">◔</span> Focus</a>
+      </nav>
+      <a href="#/focus" class="mini-timer" id="mini-timer" hidden>
+        <span class="mini-timer-phase" id="mini-timer-phase"></span>
+        <span class="mini-timer-time" id="mini-timer-time">00:00</span>
+      </a>
+      <p class="sidebar-foot">Everything stays on this device.</p>
+    </aside>
+    <main class="main" id="main" tabindex="-1"></main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
